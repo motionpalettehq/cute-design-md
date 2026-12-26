@@ -3,7 +3,12 @@
 A `DESIGN.md` is a plain text file that tells an AI coding tool how a page should look before it builds one: colours, type,
 buttons, layout, motion and wording. The ones here are for sites that should feel cute, loud and touchable.
 
-There is one file so far. More styles will be added here.
+There are two styles so far. More will be added here.
+
+| | Good for |
+|---|---|
+| [Lunch Box](#lunch-box) | Shops, cafes, stickers. Sunny, sleepy, soft |
+| [Capsule Toy](#capsule-toy) | Toys, snacks, drops. Night-time, shiny, cheeky |
 
 ## Lunch Box
 
@@ -21,6 +26,23 @@ cafes, toys, stickers and anything you can hold.
 We gave Claude Code this file and one request: a page for a small shop that sells handmade candles. It wrote the headline and
 drew the candles itself. The shop is made up. This is one run, and we have filled a few small gaps in the file since.
 
+## Capsule Toy
+
+![A plain purple page for a toy shop changes into a lantern-lit night page as six capsules roll out of a red toy machine](docs/capsule-toy.webp)
+
+A red toy machine outside an old sweet shop, just after rain. The headline is a lit shop sign, products sit in plastic
+capsules, and nothing moves until somebody turns the knob. It suits toys, snacks, stickers, drops and anything sold as a surprise.
+
+[DESIGN.md](capsule-toy/DESIGN.md) · [日本語版](capsule-toy/DESIGN.ja.md) · [Turn the knob yourself](https://motionsites.tech/capsule-toy/?utm_source=github&utm_medium=readme&utm_campaign=design-md)
+
+### What came out when we tried it
+
+![A night-blue page for a soap shop with the headline Don't bite the soap and a red machine full of soaps with faces](docs/soap-shop.webp)
+
+We gave Claude Code this file and asked for a page for a small shop that sells handmade soap. It turned the machine into a
+soap dispenser with a tap, and wrote the headline. The shop and its prices are made up. This is one run, and we have filled a
+few small gaps in the file since.
+
 ## How to use one
 
 1. Save the `DESIGN.md` in your project's folder.
@@ -29,15 +51,15 @@ drew the candles itself. The shop is made up. This is one run, and we have fille
 
 ```text
 Read DESIGN.md first. Build a one-page website for [what you sell] in that style.
-Replace the lunch with my products, and keep my links and forms working.
+Replace the examples with my products, and keep my links and forms working.
 ```
 
-The page in the picture is our own example, with artwork we made for it. The file holds the rules and no pictures, so bring
+The moving pictures show our own examples, with artwork we made for them. The files hold the rules and no pictures, so bring
 your own product photos or drawings. The result changes a little every time.
 
 ## Six sentences, if you don't want a file
 
-Each one fixes a single thing. Paste only the ones you need.
+These come from Lunch Box. Each one fixes a single thing, so paste only the ones you need.
 
 1. **Words.** Write every line the way someone at the counter would say it out loud. Six words or fewer for the headline. Never use elevate, seamless, unlock or crafted.
 2. **Colours.** Take every colour from the product and the table it sits on. No purple. No gradient on the letters.
@@ -46,7 +68,7 @@ Each one fixes a single thing. Paste only the ones you need.
 5. **Shapes.** No cards. Put each item on something from the shop, like a plate, and tilt it a little. Make the buttons look like you could press them with your thumb.
 6. **Motion.** They are all asleep and breathing slowly. When my cursor reaches one, only that one wakes up and hops. Nothing else moves.
 
-You can [watch each sentence change the page](https://motionsites.tech/lunchbox/?utm_source=github&utm_medium=readme&utm_campaign=design-md) one at a time.
+You can [watch each sentence change the page](https://motionsites.tech/lunchbox/?utm_source=github&utm_medium=readme&utm_campaign=design-md) one at a time, or [get the Capsule Toy six](https://motionsites.tech/capsule-toy/?utm_source=github&utm_medium=readme&utm_campaign=design-md).
 
 ## Using the files
 
